@@ -22,10 +22,10 @@ Serial1.begin(115200, SERIAL_8N1);
 
 ## ESP32
 
-Serial | RX Pin
--------|-------
-Serial1| GPIO9
-Serial2| GPIO16
+Serial | RX Pin | TX Pin
+-------|--------|--------
+Serial1| GPIO9  | GPIO10
+Serial2| GPIO16 | GPIO17
 
 Maximum current per GPIO
 Recommended (safe): ~12 mA per pin
