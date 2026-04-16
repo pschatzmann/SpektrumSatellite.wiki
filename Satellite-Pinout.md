@@ -6,3 +6,15 @@ Pin | Color | Purpose
 1   |Orange | 3.3VDC +/-5%, 20mA max
 2   |Black  | GND
 3   |Gray   | DATA
+
+
+## ESP32
+
+Serial | RX Pin
+-------|-------
+Serial1| GPIO9
+Serial2| GPIO16
+
+Maximum current per GPIO
+Recommended (safe): ~12 mA per pin
+Absolute maximum: ~40 mA per pin (DO NOT rely on this)
