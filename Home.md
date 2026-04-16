@@ -1,1 +1,1 @@
-Pinout
+[Satellite Pinout](https://github.com/pschatzmann/SpektrumSatellite/wiki/Satellite-Pinout)
