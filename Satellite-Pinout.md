@@ -7,6 +7,18 @@ Pin | Color | Purpose
 2   |Black  | GND
 3   |Gray   | DATA
 
+A Spektrum DSM satellite receiver (often called a Spektrum satellite) uses a very specific UART configuration:
+
+## Serial settings
+
+- Baud rate: 115200
+- Data bits: 8
+- Parity: None
+- Stop bits: 1
+
+```C++
+Serial1.begin(115200, SERIAL_8N1);
+```
 
 ## ESP32
 
